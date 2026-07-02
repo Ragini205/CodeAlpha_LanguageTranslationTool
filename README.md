@@ -1,4 +1,4 @@
-# CodeAlpha_LanguageTranslationTool
+# Language_Translation_Tool
 Language Translation Tool: 
 This is a web-based Language Translation Tool built using Python (Flask), HTML, CSS, and JavaScript.
 It allows users to translate text between multiple languages, copy the translated result, and listen to it using text-to-speech.
